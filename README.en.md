@@ -5,8 +5,7 @@
 [日本語 README](README.md)
 
 ## Demo
-<!-- Place a 10-second demo GIF or screenshot here -->
-`![Demo](docs/demo.gif)`
+![Demo](docs/demo.gif)
 
 ## Features
 - 100% local, zero cloud API fees, privacy-first

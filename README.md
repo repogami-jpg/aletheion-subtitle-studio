@@ -4,9 +4,8 @@
 
 [English README](README.en.md)
 
-## デモ（スクリーンショット / GIF 差し替え枠）
-<!-- ここに 10 秒程度のデモ GIF またはスクリーンショットを配置してください -->
-`![Demo](docs/demo.gif)`
+## デモ
+![Demo](docs/demo.gif)
 
 ## 特徴
 - API キー不要・完全ローカル動作（プライバシー保護）
