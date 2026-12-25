@@ -5,7 +5,7 @@
 [日本語 README](README.md)
 
 ## Demo
-![Demo](docs/demo.gif)
+![Demo](docs/real_demo.gif)
 
 ## Features
 - 100% local, zero cloud API fees, privacy-first
